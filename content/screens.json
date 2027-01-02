@@ -1,0 +1,286 @@
+{
+  "screens": [
+    {
+      "file": "assets/screens/perception-agents.png",
+      "alt": "Microsoft Defender portal, Perception, Agents page. Two agents are ready for setup, both marked Preview: Incident Remediation Agent and Threat Hunting Agent. Below, ten agents are in use and Active, with Run access: Attack Investigation, Detection Authoring, Identity Risk Reduction (Preview), Posture Prioritization, Recon, Risk Reduction (Preview), Threat Intelligence, Web App Pen Test (Preview), Web App Risk Reduction (Preview) and Triage.",
+      "source": "https://security.microsoft.com/perception/agents",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-agent-overview.png",
+      "alt": "Threat Intelligence Agent detail page, Overview tab. It shows About this agent, four playbooks that use it (Protect against a threat, Detect emerging threats, Extract threat intelligence, and Hunt for a threat, which requires setup), Permissions with the single entry Security data basics (read), and an Identity section with Agent ID and Agentic User ID. The ID values are hidden behind grey bars.",
+      "source": "https://security.microsoft.com/perception/agents",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-agent-performance.png",
+      "alt": "Threat Intelligence Agent detail page, Performance tab, date range Last 30 days. A bar chart of agent sessions by start date shows one completed session. The legend lists five statuses. Three metrics are shown: Task success 100%, Approvals granted dash, Automatic start 0%.",
+      "source": "https://security.microsoft.com/perception/agents",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-playbooks.png",
+      "alt": "Perception Playbooks page with a New session button. Two playbooks that require setup, Hunt for a threat and Remediate AI Driven Attack, then a table of 13 playbooks with columns Playbook name, Automation, Description, Agents and Required inputs.",
+      "source": "https://security.microsoft.com/perception/playbooks",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-sessions.png",
+      "alt": "Perception Sessions page in list view. Filters for Status, Method, Initiated by, Agents and a creation time range. Columns Session title, Status, Started on, Started by, Last activity and Playbook. The list is empty and reads: There are no sessions available.",
+      "source": "https://security.microsoft.com/perception/sessions",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-new-chat.png",
+      "alt": "Perception New Chat page with the heading What would you like to do next, a box to ask a security question or describe a task, a What's happening list, and three playbook cards: Triage alert, Protect against a threat and Detect emerging threats. Nothing has been typed.",
+      "source": "https://security.microsoft.com/perception/chat",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-ti-form.png",
+      "alt": "Extract threat intelligence form with a public Microsoft Security Blog URL in the article field, the Threat Intelligence Agent listed, and an active Start session button.",
+      "source": "https://security.microsoft.com/perception/playbooks",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-ti-running.png",
+      "alt": "A running Extract threat intelligence session with status In progress, a Stop session button, one task under way, one input and no outputs yet.",
+      "source": "https://security.microsoft.com/perception/sessions",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-ti-summary.png",
+      "alt": "A completed Extract threat intelligence session showing Tasks 1 of 1, one input and two Markdown outputs.",
+      "source": "https://security.microsoft.com/perception/sessions",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-ti-report.png",
+      "alt": "The Threat Intelligence Report opened in a completed session, with an AI-generated content warning, the input URL, report date, source and scope.",
+      "source": "https://security.microsoft.com/perception/sessions",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-playbook-pane.png",
+      "alt": "Playbook details pane for Extract threat intelligence with New session, description, required input and the agent used.",
+      "source": "https://security.microsoft.com/perception/playbooks",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-recon-form.png",
+      "alt": "Identify attack paths form with a warning that the Recon Agent needs Azure subscription and Microsoft Graph access, and a required Azure subscription field.",
+      "source": "https://security.microsoft.com/perception/playbooks",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-recon-plan.png",
+      "alt": "An approved Recon Agent plan showing its Goal and read-only Scope. Subscription names and IDs are masked.",
+      "source": "https://security.microsoft.com/perception/sessions",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-sessions-completed.png",
+      "alt": "Sessions list with five completed sessions, showing session title, status and start time, with the Status filter above.",
+      "source": "https://security.microsoft.com/perception/sessions",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/defender-attack-paths-overview.png",
+      "alt": "Attack surface management overview in a lab tenant: a chart of cloud, on-premises and hybrid attack paths over two weeks. The cloud line falls to zero on 01/02, so your chart will differ. Dates are month/day.",
+      "source": "https://security.microsoft.com/attack-paths",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-sessions-cards.png",
+      "alt": "Sessions in card view with columns In progress, Waiting for input, Completed and Ended with failures. One completed Extract threat intelligence session.",
+      "source": "https://security.microsoft.com/perception/sessions",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/defender-cases-queue.png",
+      "alt": "The Cases page that the Incidents link opens, with a Switch back to incidents button, Incident and Generic tabs, and an empty queue.",
+      "source": "https://security.microsoft.com/incidents",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-triage-agent.png",
+      "alt": "Triage Agent overview: status Active, a Pause button, tasks it performs, and a Sessions panel with Automatic and Manual tabs.",
+      "source": "https://security.microsoft.com/perception/agents",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-cost-estimator.png",
+      "alt": "Estimate Costs page with six agent outcome types, a Monthly units box for each, a Cloud subscription picker and an Export button. Price columns are hidden.",
+      "source": "https://security.microsoft.com/perception-cost-estimator",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/defender-advanced-hunting.png",
+      "alt": "Advanced hunting page with the table schema on the left, an empty query editor, a greyed-out Run query button and an empty query history.",
+      "source": "https://security.microsoft.com/v2/advanced-hunting",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher"
+    },
+    {
+      "file": "assets/screens/perception-ti-form-marked.png",
+      "alt": "Extract threat intelligence form with a public Microsoft Security Blog URL in the article field, the Threat Intelligence Agent listed, and an active Start session button. Marker 1 is on the Start session button, which creates the session and can cost money.",
+      "source": "https://security.microsoft.com/perception/playbooks",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher",
+      "legend": [
+        "the Start session button, which creates the session and can cost money"
+      ],
+      "markedFrom": "assets/screens/perception-ti-form.png"
+    },
+    {
+      "file": "assets/screens/perception-recon-form-marked.png",
+      "alt": "Identify attack paths form with a warning that the Recon Agent needs Azure subscription and Microsoft Graph access, and a required Azure subscription field. Marker 1 is on the Azure subscription field; Start session stays greyed out until it is filled.",
+      "source": "https://security.microsoft.com/perception/playbooks",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher",
+      "legend": [
+        "the Azure subscription field; Start session stays greyed out until it is filled"
+      ],
+      "markedFrom": "assets/screens/perception-recon-form.png"
+    },
+    {
+      "file": "assets/screens/perception-triage-agent-marked.png",
+      "alt": "Triage Agent overview: status Active, a Pause button, tasks it performs, and a Sessions panel with Automatic and Manual tabs. Marker 1 is on the Pause button, which stops automatic runs. Marker 2 is on the Automatic tab, which lists sessions the agent started by itself. Marker 3 is on the tasks the agent performs.",
+      "source": "https://security.microsoft.com/perception/agents",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher",
+      "legend": [
+        "the Pause button, which stops automatic runs",
+        "the Automatic tab, which lists sessions the agent started by itself",
+        "the tasks the agent performs"
+      ],
+      "markedFrom": "assets/screens/perception-triage-agent.png"
+    },
+    {
+      "file": "assets/screens/perception-ti-running-marked.png",
+      "alt": "A running Extract threat intelligence session with status In progress, a Stop session button, one task under way, one input and no outputs yet. Marker 1 is on the status, In progress. Marker 2 is on the summary, which stays empty until the agent finishes. Marker 3 is on the Stop session button, which cannot be undone.",
+      "source": "https://security.microsoft.com/perception/sessions",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher",
+      "legend": [
+        "the status, In progress",
+        "the summary, which stays empty until the agent finishes",
+        "the Stop session button, which cannot be undone"
+      ],
+      "markedFrom": "assets/screens/perception-ti-running.png"
+    },
+    {
+      "file": "assets/screens/perception-ti-summary-marked.png",
+      "alt": "A completed Extract threat intelligence session showing Tasks 1 of 1, one input and two Markdown outputs. Marker 1 is on the AI-generated banner, which tells you to check the content for accuracy. Marker 2 is on Key findings, the agent's own summary. Marker 3 is on Outputs, the audit log and the report, each a Markdown file.",
+      "source": "https://security.microsoft.com/perception/sessions",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher",
+      "legend": [
+        "the AI-generated banner, which tells you to check the content for accuracy",
+        "Key findings, the agent's own summary",
+        "Outputs, the audit log and the report, each a Markdown file"
+      ],
+      "markedFrom": "assets/screens/perception-ti-summary.png"
+    },
+    {
+      "file": "assets/screens/perception-ti-report-marked.png",
+      "alt": "The Threat Intelligence Report opened in a completed session, with an AI-generated content warning, the input URL, report date, source and scope. Marker 1 is on the AI-generated banner, which tells you to check the content for accuracy. Marker 2 is on the report title, built from the article you gave it. Marker 3 is on Source selection and Scope, which say what the agent used and what it did not.",
+      "source": "https://security.microsoft.com/perception/sessions",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher",
+      "legend": [
+        "the AI-generated banner, which tells you to check the content for accuracy",
+        "the report title, built from the article you gave it",
+        "Source selection and Scope, which say what the agent used and what it did not"
+      ],
+      "markedFrom": "assets/screens/perception-ti-report.png"
+    },
+    {
+      "file": "assets/screens/perception-recon-plan-marked.png",
+      "alt": "An approved Recon Agent plan showing its Goal and read-only Scope. Subscription names and IDs are masked. Marker 1 is on the line showing a person approved the plan before the run. Marker 2 is on Goal, what the agent will do. Marker 3 is on Scope, which says no Azure or Entra resources will be modified.",
+      "source": "https://security.microsoft.com/perception/sessions",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher",
+      "legend": [
+        "the line showing a person approved the plan before the run",
+        "Goal, what the agent will do",
+        "Scope, which says no Azure or Entra resources will be modified"
+      ],
+      "markedFrom": "assets/screens/perception-recon-plan.png"
+    },
+    {
+      "file": "assets/screens/perception-sessions-cards-marked.png",
+      "alt": "Sessions in card view with columns In progress, Waiting for input, Completed and Ended with failures. One completed Extract threat intelligence session. Marker 1 is on Waiting for input, where a request for approval would appear. Marker 2 is on a completed session, with its title, date and the agent that ran it.",
+      "source": "https://security.microsoft.com/perception/sessions",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher",
+      "legend": [
+        "Waiting for input, where a request for approval would appear",
+        "a completed session, with its title, date and the agent that ran it"
+      ],
+      "markedFrom": "assets/screens/perception-sessions-cards.png"
+    },
+    {
+      "file": "assets/screens/defender-cases-queue-marked.png",
+      "alt": "The Cases page that the Incidents link opens, with a Switch back to incidents button, Incident and Generic tabs, and an empty queue. Marker 1 is on Switch back to incidents, the link to the older incident queue. Marker 2 is on the item count, zero in this lab tenant. Marker 3 is on the Priority score filter, because a default filter can hide cases. Marker 4 is on the empty queue message.",
+      "source": "https://security.microsoft.com/incidents",
+      "captured": "2027-01-02",
+      "redaction": "reviewed",
+      "reviewedBy": "Researcher",
+      "legend": [
+        "Switch back to incidents, the link to the older incident queue",
+        "the item count, zero in this lab tenant",
+        "the Priority score filter, because a default filter can hide cases",
+        "the empty queue message"
+      ],
+      "markedFrom": "assets/screens/defender-cases-queue.png"
+    }
+  ]
+}

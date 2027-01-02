@@ -1,0 +1,65 @@
+{
+  "_note": "Only logos listed here render and ship. Every entry needs an approval record. Customer entries must be fictional: real customer logos are not allowed. Files live in site/assets/logos/. `npm run check:logos -- --release` fails while any approval is not confirmed.",
+  "microsoft": {
+    "name": "Microsoft",
+    "light": "assets/logos/microsoft-light-bg.png",
+    "dark": "assets/logos/microsoft-dark-bg.png",
+    "source": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/legal/intellectualproperty/trademarks/Microsoft_logo_third_party_usage_guidance_.pdf",
+    "approval": {
+      "by": "Project owner",
+      "date": "2027-01-01",
+      "evidence": "The project owner, a Microsoft employee who will run the lab with customers, approved use of the Microsoft logo on 2027-01-01 in the project chat. Customer logos are not used. Microsoft's guidance says a formal license is the general rule, so this records the owner's decision to proceed.",
+      "status": "confirmed"
+    }
+  },
+  "approved": [
+    {
+      "name": "Harbourline Logistics",
+      "fictional": true,
+      "file": "assets/logos/harbourline-light-bg.svg",
+      "fileDark": "assets/logos/harbourline-dark-bg.svg",
+      "approval": {
+        "by": "Visual Designer",
+        "date": "2027-01-01",
+        "evidence": "Invented company (freight company in the lab story). Artwork drawn for this workshop with SIL OFL fonts, outlined. No real organisation or customer. Project owner's instruction 2027-01-01: no customer logos, use fictional ones.",
+        "status": "confirmed"
+      }
+    },
+    {
+      "name": "Brackenfield Mutual",
+      "fictional": true,
+      "file": "assets/logos/brackenfield-light-bg.svg",
+      "fileDark": "assets/logos/brackenfield-dark-bg.svg",
+      "approval": {
+        "by": "Visual Designer",
+        "date": "2027-01-01",
+        "evidence": "Invented company (mutual insurer). Artwork drawn for this workshop with SIL OFL fonts, outlined. No real organisation or customer. Project owner's instruction 2027-01-01: no customer logos, use fictional ones.",
+        "status": "confirmed"
+      }
+    },
+    {
+      "name": "Oakvane Energy",
+      "fictional": true,
+      "file": "assets/logos/oakvane-light-bg.svg",
+      "fileDark": "assets/logos/oakvane-dark-bg.svg",
+      "approval": {
+        "by": "Visual Designer",
+        "date": "2027-01-01",
+        "evidence": "Invented company (energy utility). Artwork drawn for this workshop with SIL OFL fonts, outlined. No real organisation or customer. Project owner's instruction 2027-01-01: no customer logos, use fictional ones.",
+        "status": "confirmed"
+      }
+    },
+    {
+      "name": "Pellucid Labs",
+      "fictional": true,
+      "file": "assets/logos/pellucid-light-bg.svg",
+      "fileDark": "assets/logos/pellucid-dark-bg.svg",
+      "approval": {
+        "by": "Visual Designer",
+        "date": "2027-01-01",
+        "evidence": "Invented company (pharma lab). Artwork drawn for this workshop with SIL OFL fonts, outlined. No real organisation or customer. Project owner's instruction 2027-01-01: no customer logos, use fictional ones.",
+        "status": "confirmed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zero Hour</title>
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem("zdd.theme"); } catch (e) {}
+    if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/brand.css">
+<link rel="stylesheet" href="css/shell.css">
+<link rel="stylesheet" href="css/unit.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <button id="btn-left" class="icon-btn only-narrow" aria-label="Open course menu" aria-expanded="false" aria-controls="left-rail">☰</button>
+  <a class="brand" href="#/">Zero Hour</a>
+  <span id="progress" class="progress" aria-live="polite"></span>
+  <button id="btn-theme" class="icon-btn" aria-label="Switch theme"></button>
+  <button id="btn-right" class="icon-btn only-narrow" aria-label="Open page outline" aria-expanded="false" aria-controls="right-rail">≡</button>
+</header>
+<div id="banner" class="banner" role="status" hidden>Your browser blocks local storage, so progress is kept for this visit only.</div>
+<div class="layout">
+  <nav id="left-rail" class="rail rail-left" aria-label="Course">
+    <label class="sr-only" for="filter">Filter modules and units by title</label>
+    <input id="filter" type="search" placeholder="Filter by title" autocomplete="off">
+    <div id="tree"></div>
+    <button id="btn-reset" class="link-btn">Reset progress</button>
+  </nav>
+  <main id="main" tabindex="-1"><noscript><p class="callout">This course needs JavaScript. Please enable it and reload.</p></noscript></main>
+  <aside id="right-rail" class="rail rail-right" aria-label="In this page"></aside>
+</div>
+<footer class="site-footer"><a href="#/about">About the author</a></footer>
+<div id="scrim" class="scrim" hidden></div>
+<script src="content/model.js"></script>
+<script src="content/course.js"></script>
+<script src="content/module-1.js"></script>
+<script src="content/module-2.js"></script>
+<script src="content/module-3.js"></script>
+<script src="content/module-4.js"></script>
+<script src="content/module-5.js"></script>
+<script src="content/module-6.js"></script>
+<script src="content/module-7.js"></script>
+<script src="content/module-8.js"></script>
+<script src="content/module-9.js"></script>
+<script src="content/exercises.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/dividers.js"></script>
+<script src="js/md.js"></script>
+<script src="js/labs/race-clock.js"></script>
+<script src="js/labs/assign-crew.js"></script>
+<script src="js/labs/game-day.js"></script>
+<script src="js/labs/exercise.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

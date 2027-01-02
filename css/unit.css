@@ -1,0 +1,42 @@
+/* Unit page layout: one reading column, quieter section headings, and form controls in brand colours.
+   Orange stays reserved for the attacker, so the safety note uses a neutral rule (.callout.safety). */
+
+main > h1 ~ h2 {
+  font-size: var(--step-1);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin: var(--space-5) 0 var(--space-3);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--line);
+}
+main > h1 + h2 { margin-top: var(--space-4); }
+
+main .callout { max-width: none; margin-block: var(--space-3); }
+main .callout.safety { border-left-color: var(--control-line); }
+main .callout.safety strong { color: var(--text); }
+
+.steps { max-width: var(--measure); }
+.steps li::marker { color: var(--defender); font-weight: 700; }
+
+.decision { margin-block: var(--space-3); }
+.decision th, .decision td { border-color: var(--line); }
+
+.quiz fieldset { min-width: 0; padding: var(--space-4); background: var(--surface); }
+.quiz legend { float: left; width: 100%; padding: 0; margin-bottom: var(--space-3); font-family: var(--font-display); font-size: var(--step-0); line-height: 1.35; }
+.quiz legend + * { clear: both; }
+.opt { padding: var(--space-2) var(--space-3); border: 1px solid transparent; border-radius: var(--radius-s); cursor: pointer; }
+.opt:hover { border-color: var(--control-line); }
+.opt:has(input:checked) { border-color: var(--defender); background: var(--surface-2); }
+.opt input { accent-color: var(--defender); inline-size: 1.1rem; block-size: 1.1rem; flex: none; }
+.quiz .btn { margin-top: var(--space-2); }
+.quiz-out { font-weight: 500; }
+
+.sources { max-width: var(--measure); }
+#complete { margin-top: var(--space-5); }
+
+.topbar .brand { white-space: nowrap; }
+@media (max-width: 520px) {
+  main .callout { padding: var(--space-3); }
+  .quiz fieldset { padding: var(--space-3); }
+  .opt { padding-inline: var(--space-2); }
+}

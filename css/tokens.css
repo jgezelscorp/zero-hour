@@ -1,0 +1,87 @@
+/* Zero-Day Defense design tokens. Dark is the default; light follows the OS or the toggle (data-theme). */
+
+:root {
+  color-scheme: dark;
+  --bg: #08111f;
+  --surface: #0f1b30;
+  --surface-2: #16263f;
+  --line: #2a3d5e;
+  --control-line: #5f77a0;
+  --text: #e8eef8;
+  --muted: #a3b3cf;
+  --defender: #5cb2ff;
+  --defender-ink: #06182b;
+  --adversary: #ff6a3d;
+  --adversary-ink: #2b0d03;
+  --focus: #ffd166;
+
+  --font-display: "Bricolage Grotesque", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Instrument Sans", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-code: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+
+  --step--1: clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem);
+  --step-0: clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
+  --step-1: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --step-2: clamp(1.625rem, 1.4rem + 1vw, 2.125rem);
+  --step-3: clamp(2.125rem, 1.7rem + 2vw, 3.25rem);
+  --step-4: clamp(2.75rem, 1.9rem + 3.6vw, 4.75rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --space-6: 4rem;
+  --space-7: 7rem;
+
+  --radius-s: 4px;
+  --radius-m: 10px;
+  --measure: 62ch;
+  --page: 72rem;
+
+  /* Motion: one entrance, one draw. Reduced-motion block in components.css zeroes these. */
+  --dur-fast: 150ms;
+  --dur-draw: 1600ms;
+  --dur-rise: 600ms;
+  --ease-draw: cubic-bezier(0.5, 0, 0.2, 1);
+  --ease-out: ease;
+  --draw-delay: 1300ms;
+
+  /* Logo slots: approved logos ship as one single-color SVG, tinted by --logo-ink. */
+  --logo-ink: var(--text);
+  --logo-slot-h: 3rem;
+  --logo-slot-w: 9.5rem;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    color-scheme: light;
+    --bg: #f3f6fb;
+    --surface: #ffffff;
+    --surface-2: #e6ecf6;
+    --line: #c3cee0;
+    --control-line: #6c7f9e;
+    --text: #0a1730;
+    --muted: #42526e;
+    --defender: #0b5cad;
+    --defender-ink: #ffffff;
+    --adversary: #bf3b0f;
+    --adversary-ink: #ffffff;
+    --focus: #8a5a00;
+  }
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f3f6fb;
+  --surface: #ffffff;
+  --surface-2: #e6ecf6;
+  --line: #c3cee0;
+  --control-line: #6c7f9e;
+  --text: #0a1730;
+  --muted: #42526e;
+  --defender: #0b5cad;
+  --defender-ink: #ffffff;
+  --adversary: #bf3b0f;
+  --adversary-ink: #ffffff;
+  --focus: #8a5a00;
+}
